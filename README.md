@@ -1,0 +1,1 @@
+# tumben-discord-sepi-bang-cara-ada-yang-ke-discord
